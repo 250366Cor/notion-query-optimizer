@@ -68,3 +68,7 @@ Les recommandations reprennent les contrats du serveur Notion MCP, complétés p
 - Ressources MCP `notion://docs/query-data-sources`, `notion://docs/query-data-sources-filter-schema`, `notion://docs/query-meeting-notes-filter-schema` et `notion://docs/memory`.
 
 Les contrats des outils Notion peuvent évoluer. En cas de doute, consultez le schéma de l'outil ou la ressource MCP correspondante.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).
